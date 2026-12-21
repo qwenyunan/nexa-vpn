@@ -1,4 +1,4 @@
-# Nexa VPN (Android) v1.0.0
+# Nexa VPN (Android) v1.0.1
 
 **[Download the latest release](https://github.com/qwenyunan/qingfeng-vpn/releases/latest)** — every update ships as an APK in Releases. Older installers are kept, not deleted.
 
@@ -15,7 +15,7 @@ Many services you use at home (Google, Gmail, WhatsApp, Instagram, YouTube, Chat
 2. **Bring a foreign SIM or eSIM with roaming.** Roaming data from a non-Chinese carrier usually routes outside China's firewall, so your usual apps keep working without a VPN. It costs more and can be slower, but it is the most reliable backup. Check your carrier's China roaming price and data cap before you go.
 3. **Know the limits of local options.** Hotel Wi-Fi and Chinese SIMs are filtered; a Chinese SIM also needs real-name registration with your passport. Some hotels' "international" networks are still filtered — do not count on them.
 4. **Download offline essentials in advance:** offline maps (e.g. Amap/Gaode offline packs), an offline translation pack, and set up payment — Alipay and WeChat Pay both accept many foreign bank cards; add your card and verify identity before the trip, because SMS verification abroad can be unreliable. Screenshot your hotel address in Chinese for taxi drivers.
-5. **Use Nexa VPN in China:** open the app → make sure your subscription is imported (Proxy → **+ Add config** → Paste / QR code / File / Subscription link) → pick **Rule mode** on the home screen (Chinese sites go direct, foreign sites go through the proxy — this keeps local apps like maps and payment fast) → slide the long connect switch on Home → allow the system VPN permission. If one node is slow, switch nodes on the Proxy page or tap the lightning speed-test button.
+5. **Use Nexa VPN in China:** open the app → make sure your subscription is imported (Proxy → **+ Add config** → Paste / QR code / File / Subscription link) → pick **Rule mode** on the home screen (Chinese sites go direct, foreign sites go through the proxy — this keeps local apps like maps and payment fast) → tap the round power button on Home → allow the system VPN permission. If one node is slow, switch nodes on the Proxy page or tap the lightning speed-test button.
 6. **No subscription yet?** Nexa VPN includes no nodes. You can get a subscription here and import it into the app: https://app.yue.to/r/fast
 
 Honest limits: no tool can guarantee access — networks and blocking rules change, and connections can be slow or drop. Keep the roaming SIM as a backup, and follow local laws and regulations during your stay. The developer is not responsible for misuse.
@@ -84,9 +84,9 @@ Nexa VPN includes no nodes. If you have no subscription, you can register for on
 - Download speed test measures the current connection; per-node download speed needs connecting to each node
 
 ## Install (phone steps)
-1. Send `NexaVPN-v1.0.0.apk` (32,507,969 bytes, arm64 / 64-bit) to your Android phone, tap to install, allow "unknown sources"
+1. Send `NexaVPN-v1.0.1.apk` (32,507,969 bytes, arm64 / 64-bit) to your Android phone, tap to install, allow "unknown sources"
 2. Open "Nexa VPN" → open Proxy → **+ Add config** → Paste / QR code / File / Subscription link
-3. Pick a mode on the home screen (Rule by default) → slide the long connect switch → allow the system VPN permission
+3. Pick a mode on the home screen (Rule by default) → tap the round power button → allow the system VPN permission
 
 ## Privacy & compliance
 No data is collected or uploaded; configuration stays on your phone. Please use legally obtained nodes and follow the laws and regulations of your country/region. The developer is not responsible for misuse.
@@ -95,6 +95,12 @@ No data is collected or uploaded; configuration stays on your phone. Please use 
 - Source `app/src/main/java/com/jianbin/vpn/` (Kotlin, Android Views)
 - Manual build `./build-manual.sh` (JDK17 + SDK build-tools 35 + kotlinc + tunnel/libbox/zxing in deps)
 - Core: official WireGuard tunnel library + sing-box libbox (single gomobile core; do not add Xray/libv2ray, go.Seq conflict)
+
+## What's new in v1.0.1 (2026-12-21)
+- New multi-colour gradient UI across all five pages (Home / Config / Proxy / Import / My): soft blue-to-green-to-yellow gradient background, large white rounded cards, blue-to-cyan capsule buttons, capsule bottom bar
+- Home connect control is now a 3D round power button (tap or swipe; blue = connected, orange = connecting)
+- UI only — features unchanged; 161/161 unit tests pass. Real-device feel not yet tested, feedback welcome
+- This 64-bit (arm64) package does not support 32-bit phones; 32-bit devices keep the separate 32-bit package
 
 ## What's new in v1.0.0 (2026-12-19)
 
@@ -125,7 +131,11 @@ No data is collected or uploaded; configuration stays on your phone. Please use 
 
 ## Screenshots
 
-![v1.0.0 real interface (actual emulator screenshots)](screenshots/v100-main-pages.png)
+![v1.0.1 Home](screenshots/v101-home.png)
+![v1.0.1 Config](screenshots/v101-config.png)
+![v1.0.1 Proxy](screenshots/v101-proxy.png)
+![v1.0.1 Import](screenshots/v101-import.png)
+![v1.0.1 My](screenshots/v101-mine.png)
 
 ## Version history
 
@@ -135,6 +145,7 @@ Older installers are kept, not deleted; new versions are added on top. Each vers
 
 | Version | Date | File | Release |
 | --- | --- | --- | --- |
+| v1.0.1 | 2026-12-21 | NexaVPN-v1.0.1.apk | https://github.com/qwenyunan/qingfeng-vpn/releases/tag/v1.0.1 |
 | v1.0.0 | 2026-12-19 | NexaVPN-v1.0.0.apk | https://github.com/qwenyunan/qingfeng-vpn/releases/tag/v1.0.0 |
 | v4.2.0 | 2026-12-18 | NexaVPN-v4.2.0.apk | https://github.com/qwenyunan/qingfeng-vpn/releases/tag/v4.2.0 |
 | v4.1 | 2026-12-18 | NexaVPN-v4.1.apk | https://github.com/qwenyunan/qingfeng-vpn/releases/tag/v4.1 |
@@ -146,7 +157,7 @@ Older installers are kept, not deleted; new versions are added on top. Each vers
 
 ---
 
-# Nexa VPN（安卓）v1.0.0
+# Nexa VPN（安卓）v1.0.1
 
 **[下载最新版](https://github.com/qwenyunan/qingfeng-vpn/releases/latest)**：每次更新都在 Release 放最新版 APK 安装包。旧版安装包都留着不删。
 
@@ -163,7 +174,7 @@ Older installers are kept, not deleted; new versions are added on top. Each vers
 2. **备好境外 SIM / eSIM 漫游。** 境外运营商的漫游流量通常不经过中国防火墙，常用 App 不开 VPN 也能用。缺点是贵、可能慢，但它是最可靠的后备。出发前查清运营商的中国漫游价格和流量上限。
 3. **认清本地选项的限制。** 酒店 WiFi 和中国 SIM 都被过滤；中国 SIM 还要用护照实名登记。有些酒店号称「国际网络」其实照样过滤，别指望它。
 4. **提前下好离线必需品：** 离线地图（如高德离线包）、离线翻译包，并提前设好支付——支付宝和微信支付都支持很多境外银行卡，出发前绑好卡、做完身份验证，因为在国外收短信验证码经常不靠谱。把酒店中文地址截图存好，给出租车司机看。
-5. **在中国用 Nexa VPN：** 打开 App → 确认订阅已导入（代理页「＋ 添加配置」→ 粘贴 / 二维码 / 文件 / 订阅链接）→ 首页选**规则模式**（国内网站直连、国外网站走代理，地图支付等本地 App 不卡）→ 滑动首页长条连接开关 → 允许系统 VPN 授权。某个节点慢，就在代理页换节点，或点闪电测速按钮。
+5. **在中国用 Nexa VPN：** 打开 App → 确认订阅已导入（代理页「＋ 添加配置」→ 粘贴 / 二维码 / 文件 / 订阅链接）→ 首页选**规则模式**（国内网站直连、国外网站走代理，地图支付等本地 App 不卡）→ 点首页圆形电源按钮 → 允许系统 VPN 授权。某个节点慢，就在代理页换节点，或点闪电测速按钮。
 6. **还没有订阅？** Nexa VPN 不内置节点。可通过此链接获取订阅，再导入 App 使用：https://app.yue.to/r/fast
 
 实话说清：没有任何工具能保证一定连得上——网络和封锁规则会变，连接可能慢或断。漫游 SIM 留作后备，旅行期间遵守当地法律法规。开发者不对违规使用负责。
@@ -232,9 +243,9 @@ Nexa VPN 不内置节点。没有订阅的，可通过上面旅行指南里的�
 - 下载测速测当前连接，逐节点下载速度需逐个连接测
 
 ## 安装（手机步骤）
-1. 把 `NexaVPN-v1.0.0.apk`（32,507,969 字节，arm64 / 64位）发到安卓手机，点开安装，允许「未知来源」
+1. 把 `NexaVPN-v1.0.1.apk`（32,507,969 字节，arm64 / 64位）发到安卓手机，点开安装，允许「未知来源」
 2. 打开「Nexa VPN」→ 点代理页「＋ 添加配置」→ 粘贴 / 二维码 / 文件 / 订阅链接
-3. 首页选模式（默认规则）→ 滑动长条连接开关 → 系统 VPN 授权点「确定」
+3. 首页选模式（默认规则）→ 点圆形电源按钮 → 系统 VPN 授权点「确定」
 
 ## 隐私与合规
 不收集、不上传任何数据；配置只保存在本机。请使用合法取得的节点，并遵守所在国家/地区的法律法规。开发者不对违规使用负责。
@@ -243,6 +254,12 @@ Nexa VPN 不内置节点。没有订阅的，可通过上面旅行指南里的�
 - 源码 `app/src/main/java/com/jianbin/vpn/`（Kotlin，Android Views）
 - 手动构建 `./build-manual.sh`（JDK17 + SDK build-tools 35 + kotlinc + deps 里的 tunnel/libbox/zxing）
 - 核心：WireGuard 官方 tunnel 库 + sing-box libbox（单 gomobile 核心，禁止再引入 Xray/libv2ray，go.Seq 冲突）
+
+## v1.0.1 更新内容（2026-12-21）
+- 五页全新多色渐变界面（首页/配置/代理/导入/我的）：浅蓝到浅绿浅黄柔和渐变底、白色大圆角卡片、蓝青渐变胶囊按钮、胶囊底部导航
+- 首页连接改成立体圆形电源按钮（点按或横滑；蓝色已连接、橙色连接中）
+- 只改界面、功能不变；单测161/161全过。真机手感未测，欢迎反馈
+- 本包为64位（arm64），不支持32位手机；32位老机继续用单独的32位包
 
 ## v1.0.0 更新内容（2026-12-19）
 
@@ -273,7 +290,11 @@ Nexa VPN 不内置节点。没有订阅的，可通过上面旅行指南里的�
 
 ## 界面预览
 
-![v1.0.0 实际界面（真实模拟器截图）](screenshots/v100-main-pages.png)
+![v1.0.1 首页](screenshots/v101-home.png)
+![v1.0.1 配置](screenshots/v101-config.png)
+![v1.0.1 代理](screenshots/v101-proxy.png)
+![v1.0.1 导入](screenshots/v101-import.png)
+![v1.0.1 我的](screenshots/v101-mine.png)
 
 ## 版本历史
 
@@ -283,6 +304,7 @@ Nexa VPN 不内置节点。没有订阅的，可通过上面旅行指南里的�
 
 | 版本号 | 更新日期 | 文件名 | Release |
 | --- | --- | --- | --- |
+| v1.0.1 | 2026-12-21 | NexaVPN-v1.0.1.apk | https://github.com/qwenyunan/qingfeng-vpn/releases/tag/v1.0.1 |
 | v1.0.0 | 2026-12-19 | NexaVPN-v1.0.0.apk | https://github.com/qwenyunan/qingfeng-vpn/releases/tag/v1.0.0 |
 | v4.2.0 | 2026-12-18 | NexaVPN-v4.2.0.apk | https://github.com/qwenyunan/qingfeng-vpn/releases/tag/v4.2.0 |
 | v4.1 | 2026-12-18 | NexaVPN-v4.1.apk | https://github.com/qwenyunan/qingfeng-vpn/releases/tag/v4.1 |
