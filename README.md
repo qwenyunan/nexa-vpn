@@ -1,6 +1,10 @@
-# Nexa VPN (Android) v1.0.1
+# Nexa VPN (Android) v1.0.2
 
-**[Download the latest release](https://github.com/qwenyunan/qingfeng-vpn/releases/latest)** — every update ships as an APK in Releases. Older installers are kept, not deleted.
+**Download Nexa VPN v1.0.2:**
+- **64-bit (newer phones, arm64):** [NexaVPN-v1.0.2.apk](https://github.com/qwenyunan/qingfeng-vpn/releases/download/v1.0.2/NexaVPN-v1.0.2.apk) (32,418,438 bytes)
+- **32-bit (older phones, armeabi-v7a):** [NexaVPN-v1.0.2-armeabi-v7a.apk](https://github.com/qwenyunan/qingfeng-vpn/releases/download/v1.0.2/NexaVPN-v1.0.2-armeabi-v7a.apk) (32,443,022 bytes)
+
+Older installers are kept in Releases, not deleted. Need a subscription? https://app.yue.to/r/fast
 
 **Telegram channel: https://t.me/nexa_vpn_app — updates & tips**
 
@@ -84,7 +88,7 @@ Nexa VPN includes no nodes. If you have no subscription, you can register for on
 - Download speed test measures the current connection; per-node download speed needs connecting to each node
 
 ## Install (phone steps)
-1. Send `NexaVPN-v1.0.1.apk` (32,507,969 bytes, arm64 / 64-bit) to your Android phone, tap to install, allow "unknown sources"
+1. Send `NexaVPN-v1.0.2.apk` (32,418,438 bytes, arm64 / 64-bit); older 32-bit phones use `NexaVPN-v1.0.2-armeabi-v7a.apk` (32,443,022 bytes) to your Android phone, tap to install, allow "unknown sources"
 2. Open "Nexa VPN" → open Proxy → **+ Add config** → Paste / QR code / File / Subscription link
 3. Pick a mode on the home screen (Rule by default) → tap the round power button → allow the system VPN permission
 
@@ -95,6 +99,15 @@ No data is collected or uploaded; configuration stays on your phone. Please use 
 - Source `app/src/main/java/com/jianbin/vpn/` (Kotlin, Android Views)
 - Manual build `./build-manual.sh` (JDK17 + SDK build-tools 35 + kotlinc + tunnel/libbox/zxing in deps)
 - Core: official WireGuard tunnel library + sing-box libbox (single gomobile core; do not add Xray/libv2ray, go.Seq conflict)
+
+## What's new in v1.0.2 (2026-12-23)
+- Rainbow gradient background (static, does not shift — saves battery and stays steady), rainbow neon Nexa VPN title with flowing colour and glow
+- Power button lights up white like a lamp when connected, grey when off
+- Node list is a single flat column, no country grouping; selected node lifts with a coloured shadow (no grey shadows)
+- Proxy page: Rule / Global / Direct mode pills on top; bottom bar selected tab rises with a pink gradient highlight
+- New app icon: diagonal rainbow stripes with a big flat white N
+- Language list alignment fixed: every language (including Arabic) is left-aligned
+- Features unchanged otherwise; 161/161 unit tests pass. Two packages: 64-bit arm64 for newer phones, 32-bit armeabi-v7a for older phones
 
 ## What's new in v1.0.1 (2026-12-21)
 - New multi-colour gradient UI across all five pages (Home / Config / Proxy / Import / My): soft blue-to-green-to-yellow gradient background, large white rounded cards, blue-to-cyan capsule buttons, capsule bottom bar
@@ -145,6 +158,7 @@ Older installers are kept, not deleted; new versions are added on top. Each vers
 
 | Version | Date | File | Release |
 | --- | --- | --- | --- |
+| v1.0.2 | 2026-12-23 | NexaVPN-v1.0.2.apk / NexaVPN-v1.0.2-armeabi-v7a.apk | https://github.com/qwenyunan/qingfeng-vpn/releases/tag/v1.0.2 |
 | v1.0.1 | 2026-12-21 | NexaVPN-v1.0.1.apk | https://github.com/qwenyunan/qingfeng-vpn/releases/tag/v1.0.1 |
 | v1.0.0 | 2026-12-19 | NexaVPN-v1.0.0.apk | https://github.com/qwenyunan/qingfeng-vpn/releases/tag/v1.0.0 |
 | v4.2.0 | 2026-12-18 | NexaVPN-v4.2.0.apk | https://github.com/qwenyunan/qingfeng-vpn/releases/tag/v4.2.0 |
@@ -157,9 +171,13 @@ Older installers are kept, not deleted; new versions are added on top. Each vers
 
 ---
 
-# Nexa VPN（安卓）v1.0.1
+# Nexa VPN（安卓）v1.0.2
 
-**[下载最新版](https://github.com/qwenyunan/qingfeng-vpn/releases/latest)**：每次更新都在 Release 放最新版 APK 安装包。旧版安装包都留着不删。
+**下载 Nexa VPN v1.0.2：**
+- **64 位（新手机，arm64）：** [NexaVPN-v1.0.2.apk](https://github.com/qwenyunan/qingfeng-vpn/releases/download/v1.0.2/NexaVPN-v1.0.2.apk)（32,418,438 字节）
+- **32 位（老手机，armeabi-v7a）：** [NexaVPN-v1.0.2-armeabi-v7a.apk](https://github.com/qwenyunan/qingfeng-vpn/releases/download/v1.0.2/NexaVPN-v1.0.2-armeabi-v7a.apk)（32,443,022 字节）
+
+旧版安装包都留着不删。需要订阅？https://app.yue.to/r/fast
 
 **Telegram频道：https://t.me/nexa_vpn_app — 更新与使用技巧**
 
@@ -243,7 +261,7 @@ Nexa VPN 不内置节点。没有订阅的，可通过上面旅行指南里的�
 - 下载测速测当前连接，逐节点下载速度需逐个连接测
 
 ## 安装（手机步骤）
-1. 把 `NexaVPN-v1.0.1.apk`（32,507,969 字节，arm64 / 64位）发到安卓手机，点开安装，允许「未知来源」
+1. 把 `NexaVPN-v1.0.2.apk`（32,418,438 字节，arm64 / 64位；32位老机用 `NexaVPN-v1.0.2-armeabi-v7a.apk`，32,443,022 字节）发到安卓手机，点开安装，允许「未知来源」
 2. 打开「Nexa VPN」→ 点代理页「＋ 添加配置」→ 粘贴 / 二维码 / 文件 / 订阅链接
 3. 首页选模式（默认规则）→ 点圆形电源按钮 → 系统 VPN 授权点「确定」
 
@@ -254,6 +272,15 @@ Nexa VPN 不内置节点。没有订阅的，可通过上面旅行指南里的�
 - 源码 `app/src/main/java/com/jianbin/vpn/`（Kotlin，Android Views）
 - 手动构建 `./build-manual.sh`（JDK17 + SDK build-tools 35 + kotlinc + deps 里的 tunnel/libbox/zxing）
 - 核心：WireGuard 官方 tunnel 库 + sing-box libbox（单 gomobile 核心，禁止再引入 Xray/libv2ray，go.Seq 冲突）
+
+## v1.0.2 更新内容（2026-12-23）
+- 主背景彩虹渐变静止不动（颜色不变换，省电更稳），左上角 Nexa VPN 彩虹霓虹字字内颜色流动发光
+- 中间电源按钮开启后白色亮灯，关闭后灰色
+- 节点单栏平铺，不按国家分类，选中白卡凸起、彩色阴影不用灰
+- 代理页顶部规则 / 全局 / 直连模式胶囊；底栏选中项粉色渐变凸起高亮
+- 新桌面图标：斜条纹拼色大 N，平面不立体
+- 语言列表对齐修复：所有语言（含阿拉伯语）统一左对齐
+- 其余功能不变；单测161/161全过。双包：64位arm64给新手机，32位armeabi-v7a给老手机
 
 ## v1.0.1 更新内容（2026-12-21）
 - 五页全新多色渐变界面（首页/配置/代理/导入/我的）：浅蓝到浅绿浅黄柔和渐变底、白色大圆角卡片、蓝青渐变胶囊按钮、胶囊底部导航
@@ -304,6 +331,7 @@ Nexa VPN 不内置节点。没有订阅的，可通过上面旅行指南里的�
 
 | 版本号 | 更新日期 | 文件名 | Release |
 | --- | --- | --- | --- |
+| v1.0.2 | 2026-12-23 | NexaVPN-v1.0.2.apk / NexaVPN-v1.0.2-armeabi-v7a.apk | https://github.com/qwenyunan/qingfeng-vpn/releases/tag/v1.0.2 |
 | v1.0.1 | 2026-12-21 | NexaVPN-v1.0.1.apk | https://github.com/qwenyunan/qingfeng-vpn/releases/tag/v1.0.1 |
 | v1.0.0 | 2026-12-19 | NexaVPN-v1.0.0.apk | https://github.com/qwenyunan/qingfeng-vpn/releases/tag/v1.0.0 |
 | v4.2.0 | 2026-12-18 | NexaVPN-v4.2.0.apk | https://github.com/qwenyunan/qingfeng-vpn/releases/tag/v4.2.0 |
