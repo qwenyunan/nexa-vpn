@@ -1,8 +1,8 @@
 # Nexa VPN (Android) v1.0.2
 
 **Download Nexa VPN v1.0.2:**
-- **64-bit (newer phones, arm64):** [NexaVPN-v1.0.2.apk](https://github.com/qwenyunan/qingfeng-vpn/releases/download/v1.0.2/NexaVPN-v1.0.2.apk) (32,418,438 bytes)
-- **32-bit (older phones, armeabi-v7a):** [NexaVPN-v1.0.2-armeabi-v7a.apk](https://github.com/qwenyunan/qingfeng-vpn/releases/download/v1.0.2/NexaVPN-v1.0.2-armeabi-v7a.apk) (32,443,022 bytes)
+- **64-bit (newer phones, arm64):** [NexaVPN-v1.0.2.apk](https://github.com/qwenyunan/qingfeng-vpn/raw/main/releases/NexaVPN-v1.0.2.apk) (32,418,438 bytes)
+- **32-bit (older phones, armeabi-v7a):** [NexaVPN-v1.0.2-armeabi-v7a.apk](https://github.com/qwenyunan/qingfeng-vpn/raw/main/releases/NexaVPN-v1.0.2-armeabi-v7a.apk) (32,443,022 bytes)
 
 Older installers are kept in Releases, not deleted. Need a subscription? https://app.yue.to/r/fast
 
@@ -174,8 +174,8 @@ Older installers are kept, not deleted; new versions are added on top. Each vers
 # Nexa VPN（安卓）v1.0.2
 
 **下载 Nexa VPN v1.0.2：**
-- **64 位（新手机，arm64）：** [NexaVPN-v1.0.2.apk](https://github.com/qwenyunan/qingfeng-vpn/releases/download/v1.0.2/NexaVPN-v1.0.2.apk)（32,418,438 字节）
-- **32 位（老手机，armeabi-v7a）：** [NexaVPN-v1.0.2-armeabi-v7a.apk](https://github.com/qwenyunan/qingfeng-vpn/releases/download/v1.0.2/NexaVPN-v1.0.2-armeabi-v7a.apk)（32,443,022 字节）
+- **64 位（新手机，arm64）：** [NexaVPN-v1.0.2.apk](https://github.com/qwenyunan/qingfeng-vpn/raw/main/releases/NexaVPN-v1.0.2.apk)（32,418,438 字节）
+- **32 位（老手机，armeabi-v7a）：** [NexaVPN-v1.0.2-armeabi-v7a.apk](https://github.com/qwenyunan/qingfeng-vpn/raw/main/releases/NexaVPN-v1.0.2-armeabi-v7a.apk)（32,443,022 字节）
 
 旧版安装包都留着不删。需要订阅？https://app.yue.to/r/fast
 
