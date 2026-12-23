@@ -144,11 +144,11 @@ No data is collected or uploaded; configuration stays on your phone. Please use 
 
 ## Screenshots
 
-![v1.0.1 Home](screenshots/v101-home.png)
-![v1.0.1 Config](screenshots/v101-config.png)
-![v1.0.1 Proxy](screenshots/v101-proxy.png)
-![v1.0.1 Import](screenshots/v101-import.png)
-![v1.0.1 My](screenshots/v101-mine.png)
+![v1.0.2 Home](screenshots/v102-home.png)
+![v1.0.2 Config](screenshots/v102-config.png)
+![v1.0.2 Proxy](screenshots/v102-proxy.png)
+![v1.0.2 Import](screenshots/v102-import.png)
+![v1.0.2 My](screenshots/v102-mine.png)
 
 ## Version history
 
@@ -317,11 +317,11 @@ Nexa VPN 不内置节点。没有订阅的，可通过上面旅行指南里的�
 
 ## 界面预览
 
-![v1.0.1 首页](screenshots/v101-home.png)
-![v1.0.1 配置](screenshots/v101-config.png)
-![v1.0.1 代理](screenshots/v101-proxy.png)
-![v1.0.1 导入](screenshots/v101-import.png)
-![v1.0.1 我的](screenshots/v101-mine.png)
+![v1.0.2 首页](screenshots/v102-home.png)
+![v1.0.2 配置](screenshots/v102-config.png)
+![v1.0.2 代理](screenshots/v102-proxy.png)
+![v1.0.2 导入](screenshots/v102-import.png)
+![v1.0.2 我的](screenshots/v102-mine.png)
 
 ## 版本历史
 
