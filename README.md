@@ -1,8 +1,8 @@
 # Nexa VPN (Android) v1.0.2
 
 **Download Nexa VPN v1.0.2:**
-- **64-bit (newer phones, arm64):** [NexaVPN-v1.0.2.apk](https://github.com/qwenyunan/qingfeng-vpn/raw/main/releases/NexaVPN-v1.0.2.apk) (32,418,438 bytes)
-- **32-bit (older phones, armeabi-v7a):** [NexaVPN-v1.0.2-armeabi-v7a.apk](https://github.com/qwenyunan/qingfeng-vpn/raw/main/releases/NexaVPN-v1.0.2-armeabi-v7a.apk) (32,443,022 bytes)
+- **64-bit (newer phones, arm64):** [NexaVPN-v1.0.2.apk](https://github.com/qwenyunan/nexa-vpn/raw/main/releases/NexaVPN-v1.0.2.apk) (32,418,438 bytes)
+- **32-bit (older phones, armeabi-v7a):** [NexaVPN-v1.0.2-armeabi-v7a.apk](https://github.com/qwenyunan/nexa-vpn/raw/main/releases/NexaVPN-v1.0.2-armeabi-v7a.apk) (32,443,022 bytes)
 
 Older installers are kept in Releases, not deleted. Need a subscription? https://app.yue.to/r/fast
 
@@ -158,24 +158,24 @@ Older installers are kept, not deleted; new versions are added on top. Each vers
 
 | Version | Date | File | Release |
 | --- | --- | --- | --- |
-| v1.0.2 | 2026-12-23 | NexaVPN-v1.0.2.apk / NexaVPN-v1.0.2-armeabi-v7a.apk | https://github.com/qwenyunan/qingfeng-vpn/releases/tag/v1.0.2 |
-| v1.0.1 | 2026-12-21 | NexaVPN-v1.0.1.apk | https://github.com/qwenyunan/qingfeng-vpn/releases/tag/v1.0.1 |
-| v1.0.0 | 2026-12-19 | NexaVPN-v1.0.0.apk | https://github.com/qwenyunan/qingfeng-vpn/releases/tag/v1.0.0 |
-| v4.2.0 | 2026-12-18 | NexaVPN-v4.2.0.apk | https://github.com/qwenyunan/qingfeng-vpn/releases/tag/v4.2.0 |
-| v4.1 | 2026-12-18 | NexaVPN-v4.1.apk | https://github.com/qwenyunan/qingfeng-vpn/releases/tag/v4.1 |
-| v3.9 | 2026-12-16 | QingFengVPN-v3.9.apk | https://github.com/qwenyunan/qingfeng-vpn/releases/tag/v3.9 |
-| v3.8 | 2026-12-16 | QingFengVPN-v3.8.apk | https://github.com/qwenyunan/qingfeng-vpn/releases/tag/v3.8 |
-| v3.7 | 2026-12-16 | QingFengVPN-v3.7.apk | https://github.com/qwenyunan/qingfeng-vpn/releases/tag/v3.7 |
-| v3.6 | 2026-12-16 | QingFengVPN-v3.6.apk | https://github.com/qwenyunan/qingfeng-vpn/releases/tag/v3.6 |
-| v3.5 | 2026-12-16 | QingFengVPN-v3.5.apk | https://github.com/qwenyunan/qingfeng-vpn/releases/tag/v3.5 |
+| v1.0.2 | 2026-12-23 | NexaVPN-v1.0.2.apk / NexaVPN-v1.0.2-armeabi-v7a.apk | https://github.com/qwenyunan/nexa-vpn/releases/tag/v1.0.2 |
+| v1.0.1 | 2026-12-21 | NexaVPN-v1.0.1.apk | https://github.com/qwenyunan/nexa-vpn/releases/tag/v1.0.1 |
+| v1.0.0 | 2026-12-19 | NexaVPN-v1.0.0.apk | https://github.com/qwenyunan/nexa-vpn/releases/tag/v1.0.0 |
+| v4.2.0 | 2026-12-18 | NexaVPN-v4.2.0.apk | https://github.com/qwenyunan/nexa-vpn/releases/tag/v4.2.0 |
+| v4.1 | 2026-12-18 | NexaVPN-v4.1.apk | https://github.com/qwenyunan/nexa-vpn/releases/tag/v4.1 |
+| v3.9 | 2026-12-16 | QingFengVPN-v3.9.apk | https://github.com/qwenyunan/nexa-vpn/releases/tag/v3.9 |
+| v3.8 | 2026-12-16 | QingFengVPN-v3.8.apk | https://github.com/qwenyunan/nexa-vpn/releases/tag/v3.8 |
+| v3.7 | 2026-12-16 | QingFengVPN-v3.7.apk | https://github.com/qwenyunan/nexa-vpn/releases/tag/v3.7 |
+| v3.6 | 2026-12-16 | QingFengVPN-v3.6.apk | https://github.com/qwenyunan/nexa-vpn/releases/tag/v3.6 |
+| v3.5 | 2026-12-16 | QingFengVPN-v3.5.apk | https://github.com/qwenyunan/nexa-vpn/releases/tag/v3.5 |
 
 ---
 
 # Nexa VPN（安卓）v1.0.2
 
 **下载 Nexa VPN v1.0.2：**
-- **64 位（新手机，arm64）：** [NexaVPN-v1.0.2.apk](https://github.com/qwenyunan/qingfeng-vpn/raw/main/releases/NexaVPN-v1.0.2.apk)（32,418,438 字节）
-- **32 位（老手机，armeabi-v7a）：** [NexaVPN-v1.0.2-armeabi-v7a.apk](https://github.com/qwenyunan/qingfeng-vpn/raw/main/releases/NexaVPN-v1.0.2-armeabi-v7a.apk)（32,443,022 字节）
+- **64 位（新手机，arm64）：** [NexaVPN-v1.0.2.apk](https://github.com/qwenyunan/nexa-vpn/raw/main/releases/NexaVPN-v1.0.2.apk)（32,418,438 字节）
+- **32 位（老手机，armeabi-v7a）：** [NexaVPN-v1.0.2-armeabi-v7a.apk](https://github.com/qwenyunan/nexa-vpn/raw/main/releases/NexaVPN-v1.0.2-armeabi-v7a.apk)（32,443,022 字节）
 
 旧版安装包都留着不删。需要订阅？https://app.yue.to/r/fast
 
@@ -331,13 +331,13 @@ Nexa VPN 不内置节点。没有订阅的，可通过上面旅行指南里的�
 
 | 版本号 | 更新日期 | 文件名 | Release |
 | --- | --- | --- | --- |
-| v1.0.2 | 2026-12-23 | NexaVPN-v1.0.2.apk / NexaVPN-v1.0.2-armeabi-v7a.apk | https://github.com/qwenyunan/qingfeng-vpn/releases/tag/v1.0.2 |
-| v1.0.1 | 2026-12-21 | NexaVPN-v1.0.1.apk | https://github.com/qwenyunan/qingfeng-vpn/releases/tag/v1.0.1 |
-| v1.0.0 | 2026-12-19 | NexaVPN-v1.0.0.apk | https://github.com/qwenyunan/qingfeng-vpn/releases/tag/v1.0.0 |
-| v4.2.0 | 2026-12-18 | NexaVPN-v4.2.0.apk | https://github.com/qwenyunan/qingfeng-vpn/releases/tag/v4.2.0 |
-| v4.1 | 2026-12-18 | NexaVPN-v4.1.apk | https://github.com/qwenyunan/qingfeng-vpn/releases/tag/v4.1 |
-| v3.9 | 2026-12-16 | QingFengVPN-v3.9.apk | https://github.com/qwenyunan/qingfeng-vpn/releases/tag/v3.9 |
-| v3.8 | 2026-12-16 | QingFengVPN-v3.8.apk | https://github.com/qwenyunan/qingfeng-vpn/releases/tag/v3.8 |
-| v3.7 | 2026-12-16 | QingFengVPN-v3.7.apk | https://github.com/qwenyunan/qingfeng-vpn/releases/tag/v3.7 |
-| v3.6 | 2026-12-16 | QingFengVPN-v3.6.apk | https://github.com/qwenyunan/qingfeng-vpn/releases/tag/v3.6 |
-| v3.5 | 2026-12-16 | QingFengVPN-v3.5.apk | https://github.com/qwenyunan/qingfeng-vpn/releases/tag/v3.5 |
+| v1.0.2 | 2026-12-23 | NexaVPN-v1.0.2.apk / NexaVPN-v1.0.2-armeabi-v7a.apk | https://github.com/qwenyunan/nexa-vpn/releases/tag/v1.0.2 |
+| v1.0.1 | 2026-12-21 | NexaVPN-v1.0.1.apk | https://github.com/qwenyunan/nexa-vpn/releases/tag/v1.0.1 |
+| v1.0.0 | 2026-12-19 | NexaVPN-v1.0.0.apk | https://github.com/qwenyunan/nexa-vpn/releases/tag/v1.0.0 |
+| v4.2.0 | 2026-12-18 | NexaVPN-v4.2.0.apk | https://github.com/qwenyunan/nexa-vpn/releases/tag/v4.2.0 |
+| v4.1 | 2026-12-18 | NexaVPN-v4.1.apk | https://github.com/qwenyunan/nexa-vpn/releases/tag/v4.1 |
+| v3.9 | 2026-12-16 | QingFengVPN-v3.9.apk | https://github.com/qwenyunan/nexa-vpn/releases/tag/v3.9 |
+| v3.8 | 2026-12-16 | QingFengVPN-v3.8.apk | https://github.com/qwenyunan/nexa-vpn/releases/tag/v3.8 |
+| v3.7 | 2026-12-16 | QingFengVPN-v3.7.apk | https://github.com/qwenyunan/nexa-vpn/releases/tag/v3.7 |
+| v3.6 | 2026-12-16 | QingFengVPN-v3.6.apk | https://github.com/qwenyunan/nexa-vpn/releases/tag/v3.6 |
+| v3.5 | 2026-12-16 | QingFengVPN-v3.5.apk | https://github.com/qwenyunan/nexa-vpn/releases/tag/v3.5 |
